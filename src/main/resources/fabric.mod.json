@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "treebark",
+  "version": "${version}",
+  "name": "TreeBark+ (UNOFFICIAL)",
+  "description": "TreeBark adds bark for all vanilla trees",
+  "contact": {
+    "sources": "https://github.com/JustHari01/TreeBark-1.20.1-Fabric-Backport",
+    "homepage": "https://modrinth.com/mod/treebark"
+  },
+  "authors": [
+    "Nico_44"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/treebark/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [],
+    "main": [
+      "nazario.treebark.Treebark"
+    ]
+  },
+  "mixins": [
+    "treebark.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
